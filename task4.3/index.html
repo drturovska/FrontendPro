@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+</body>
+<script>
+    let year = +prompt("Який у вас рік народження?");
+
+    if (year == 0) {
+        alert(`Шкода, що Ви не захотіли ввести свій рік народження`);
+    }
+
+    let city = prompt("В якому місті ви живете?");
+
+        if (city == null) {
+        alert(`Шкода, що Ви не захотіли ввести назву свого міста`);
+    }
+
+    let sport = prompt("Який ваш улюблений вид спорту?");
+
+        if (sport == null) {
+        alert(`Шкода, що Ви не захотіли ввести свій улюблений вид спорту`);
+    }
+
+    let sportType;
+    let country;
+    let message;
+
+    switch (city) {
+        case "Київ":
+            message = "столиці України";
+            break;
+        case "Вашингтон":
+            message = "столиці США";
+            break;
+        case "Лондон":
+            message = "столиці Англії";
+            break;
+        default:
+            message = `місті ${city}`;
+    }
+
+    switch (sport) {
+        case "Баскетбол":
+            sportType = "Круто! Хочеш стати Майкл Джорданом?";
+            break;
+        case "Футбол":
+            sportType = "Круто! Хочеш стати Ліонелем Мессі?";
+            break;
+        case "Теніс":
+            sportType = "Круто! Хочеш стати Новаком Джоковичем?";
+            break;
+        default:
+            sportType = "";
+    }
+    
+    alert(`Вам ${2026 - year} років. Ви живете у ${message}. Ваш улюблений вид спорту - ${sport}. ${sportType}`);
+</script>
+</html>
