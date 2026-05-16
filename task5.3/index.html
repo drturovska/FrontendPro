@@ -6,14 +6,15 @@
     <title>Document</title>
 </head>
 <body>
+    
 </body>
 <script>
-    let number = 32650;
-    let str = number.toString();
-    console.log(`${str[0]} ${str[1]} ${str[2]} ${str[3]} ${str[4]}`);
-
-    //або
-
-    console.log(...number.toString());
+    let N = Number(prompt("Введіть число N:"));
+    let i = 1;
+    
+    while (i <= 100 && i * i <= N){
+        console.log(i);
+        i++
+    }
 </script>
 </html>

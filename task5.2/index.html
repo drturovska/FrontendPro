@@ -6,11 +6,16 @@
     <title>Document</title>
 </head>
 <body>
+    
 </body>
 <script>
-    let name = prompt("What is your name?");
-    let age = prompt("How old are you?");
-    let city = prompt("What city are you from?");
-    console.log(`Hi! I'm ${name} and I'm ${age} years old. I live in ${city}`);
+    let result = "";
+    
+    for (let usd = 10; usd <= 100; usd += 10) {
+        let uah = usd * 26;
+        result += uah + " ";
+    }
+
+    console.log(result)
 </script>
 </html>
