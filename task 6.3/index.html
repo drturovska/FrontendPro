@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    const contactsBook = {
+        contacts: [
+            { name: "Олексій", phone: "+380501234567", email: "oleksiy@example.com" },
+            { name: "Марія", phone: "+380679876543", email: "mariya@example.com" }
+        ],
+
+        addContact(name, phone, email) {
+            const newContact = { name, phone, email };
+            this.contacts.push(newContact);
+            console.log(`Контакт «${name}» успішно додано!`);
+        },
+
+        findContactByName(searchName) {
+            const contact = this.contacts.find(c => c.name.toLowerCase() === searchName.toLowerCase());
+            
+            if (contact) {
+                console.log(`Знайдено контакт: Ім'я: ${contact.name}, Тел: ${contact.phone}, Email: ${contact.email}`);
+                return contact;
+            } else {
+                console.log(`Контакт з ім'ям «${searchName}» не знайдено.`);
+                return null;
+            }
+        }
+    };
+
+    contactsBook.addContact("Дар'я", "+380931112233", "daria@example.com");
+
+    contactsBook.findContactByName("марія"); 
+    contactsBook.findContactByName("Іван");
+</script>
+</html>

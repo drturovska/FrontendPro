@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    const user = {
+        name: prompt("Введіть ваше ім'я"),
+        age: Number(prompt("Введіть ваш вік")),
+        city: prompt("Введіть назву вашого міста"),
+
+        getInfo() {
+            console.log(`Користувач: ${user.name}, Вік: ${user.age}, Місто: ${user.city}`);
+        }
+    };
+    console.log(user.getInfo());
+</script>
+</html>
